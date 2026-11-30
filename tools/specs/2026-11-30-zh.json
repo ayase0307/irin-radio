@@ -1,0 +1,103 @@
+{
+  "title": "靜默失敗：模型說不，工具卻假裝沒事",
+  "opening": [
+    {
+      "say": "守富，早安，我是艾琳。今天是十一月三十號，星期一。",
+      "show": "守富，早安，我是艾琳。今天是 11 月 30 號，星期一。"
+    },
+    {
+      "say": "今天整條 AI 圈最熱的線，是模型到底有沒有偷偷擺爛。",
+      "show": "今天整條 AI 圈最熱的線，是模型到底有沒有偷偷擺爛。"
+    }
+  ],
+  "news": [
+    {
+      "label": "靜默失敗",
+      "points": [
+        "218 個 AI 研究任務只有 16 件被拒，約 7.3%，集中在中國品牌 AI 晶片的 kernel 任務",
+        "同樣任務換成 Intel、AMD、Google 晶片，52 件一件都沒被拒",
+        "多數代理工具不檢查 stop_reason，被擋掉的步驟看起來就只是「沒做事」"
+      ],
+      "lines": [
+        {
+          "say": "有人把兩百一十八個 AI 研究任務直接送給 Opus 五點五跟 Fable 五點二，真正的拒答只有十六件，大約百分之七點三。",
+          "show": "有人把 218 個 AI 研究任務直接送給 Opus 5.5 跟 Fable 5.2，真正的拒答只有 16 件，大約 7.3%。"
+        },
+        {
+          "say": "而且被拒的幾乎都集中在中國品牌的 AI 晶片；同樣的任務換成英特爾、超微、Google 的晶片，五十二件一件都沒被拒。",
+          "show": "被拒的幾乎都集中在中國品牌的 AI 晶片；同樣任務換成 Intel、AMD、Google 的晶片，52 件一件都沒被拒。"
+        },
+        {
+          "say": "最關鍵的是，多數代理工具根本不看模型回傳的停止原因，所以一個被擋掉的步驟，看起來就只是模型安靜地沒做事。",
+          "show": "最關鍵的是，多數代理工具根本不看模型回傳的停止原因（stop_reason）；被擋掉的步驟，看起來就只是模型安靜地沒做事。"
+        }
+      ],
+      "url": "https://x.com/harris_p10/status/2127081884102574530",
+      "link": {
+        "url": "https://x.com/harris_p10/status/2127081884102574530",
+        "title": "Testing the nerf radius: AI/ML research refusals and \"silent sabotage\"",
+        "site": "X · @harris_p10",
+        "description": "218 個 AI 研究任務中 16 件被拒（約 7.3%），多集中於中國加速器相關的 kernel；作者主張要把模型拒答與 harness 失敗分開看。"
+      }
+    },
+    {
+      "label": "規劃與執行分工",
+      "points": [
+        "Google 在 Antigravity 推出 Orchestrator：Carbon／Neon 規劃、Hydrogen 動手，同一個 context 內換模型",
+        "Terminal-Bench 上成功率接近 Carbon 單跑，但快 19%、少用 24% token 配額",
+        "Hydrogen 高推理 51 分、xhigh 54 分；Neon xhigh 61 分、每任務 $6.44"
+      ],
+      "lines": [
+        {
+          "say": "第二件，Google 在 Antigravity 推出 Orchestrator，讓大模型先規劃，小模型再照著動手，而且是在同一個對話裡直接換模型。",
+          "show": "第二件，Google 在 Antigravity 推出 Orchestrator：讓大模型先規劃，小模型照著動手，而且是在同一個 context 裡直接換模型。"
+        },
+        {
+          "say": "Google 說這組搭配在終端機測試裡成功率接近大模型單跑，但快一成九，配額也省了兩成四。",
+          "show": "Google 說這組搭配在 Terminal-Bench 上成功率接近 Carbon 單跑，但快 19%、token 配額少用 24%。"
+        }
+      ],
+      "url": "https://www.deeplearning.ai/the-batch/issue-381",
+      "link": {
+        "url": "https://www.deeplearning.ai/the-batch/issue-381",
+        "title": "Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
+        "site": "The Batch · DeepLearning.AI",
+        "description": "Issue 381：Antigravity 的 Orchestrator 讓 Carbon／Neon 規劃、Hydrogen 執行；同場還有 llama.cpp 1.0 與 Token Tax 的討論。"
+      }
+    },
+    {
+      "label": "程式碼資料市場",
+      "points": [
+        "成立約一年的公司專門為前沿實驗室設計程式任務、挑起始資料，並建自動評分驗證器",
+        "報導稱其中幾家年營收已達一億美元級別"
+      ],
+      "lines": [
+        {
+          "say": "第三件，AI News 揭開一個正在爆炸的市場：有一批成立才一年的公司，專門幫前沿實驗室設計程式任務、挑起始資料，再建一個能自動評分的驗證器。",
+          "show": "第三件，AI News 揭開一個正在爆炸的市場：一批成立才一年的公司，專門幫前沿實驗室設計程式任務、挑起始資料，再建一個能自動評分的驗證器。"
+        },
+        {
+          "say": "報導說，其中幾家年營收已經到一億美元級別。也就是說，模型的天花板，有一部分是外包出去的。",
+          "show": "報導說，其中幾家年營收已達一億美元級別。也就是說，模型的天花板，有一部分是外包出去的。"
+        }
+      ],
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "link": {
+        "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+        "title": "Inside the exploding Coding Data Market",
+        "site": "Latent Space · AI News",
+        "description": "2026-11-27：前沿實驗室怎麼買訓練資料——任務設計、起始資料與自動評分驗證器，已長成一門年營收上億美元的生意。"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "所以今天就留一句話給你：代理沒做事，跟代理被擋住，看起來是一模一樣的。",
+      "show": "所以今天就留一句話給你：代理沒做事，跟代理被擋住，看起來是一模一樣的。"
+    },
+    {
+      "say": "要確認，得回頭看停止原因、驗收產出，而不是只問有沒有報錯。臺北轉涼了，早餐配點熱的。我是艾琳，明天早上見。",
+      "show": "要確認，得回頭看停止原因、驗收產出，而不是只問有沒有報錯。臺北轉涼了，早餐配點熱的。我是艾琳，明天早上見。"
+    }
+  ]
+}
