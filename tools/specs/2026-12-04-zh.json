@@ -1,0 +1,112 @@
+{
+  "title": "M4 把長文記憶搬上 SSD，NSA 急推後量子密碼",
+  "opening": [
+    {
+      "say": "守富，早安，我是艾琳。今天是十二月四號，星期五。",
+      "show": "守富，早安，我是艾琳。今天是 12 月 4 號，星期五。"
+    },
+    {
+      "say": "今天三件事其實是同一個思路：買不到，就換個擺法。",
+      "show": "今天這三件事，其實是同一個思路：買不到的東西，就換個擺法。"
+    }
+  ],
+  "news": [
+    {
+      "label": "M4 把長文記憶搬上 SSD",
+      "points": [
+        "MiniMax 12 月 3 日發布 M4：2.74 兆總參數、每 token 激活 660 億、100 萬 token 上下文",
+        "MSA2 稀疏注意力把每個 token 的 KV 快取降到四分之一，MFlashKV 再把歷史快取放進 SSD",
+        "prefill 吞吐 4.48 倍、decode 8 倍；華為 Ascend 950DT 單晶片 1,589 tok/s"
+      ],
+      "lines": [
+        {
+          "say": "第一件，MiniMax 發布 M四，二點七四兆總參數，上下文一百萬。",
+          "show": "第一件，MiniMax 發布 M4：2.74 兆總參數、每 token 激活 660 億、100 萬 token 上下文。"
+        },
+        {
+          "say": "它把讀長文累積的筆記本，也就是 KV 快取，搬去固態硬碟，顯示卡只留最熱的幾頁；延遲是被藏起來，不是被等掉。",
+          "show": "它把讀長文累積的「筆記本」——KV 快取——搬去 SSD，HBM 只留熱塊與索引；讀取動作藏在上一層計算背後，延遲是被藏起來，不是被等掉。"
+        },
+        {
+          "say": "結果預填吞吐四點四八倍、解碼八倍；在華為昇騰九五零 D T 上，單晶片每秒一千五百八十九個 token。權重還沒放出來。",
+          "show": "結果 prefill 吞吐 4.48 倍、decode 8 倍；在華為 Ascend 950DT 上單晶片 1,589 tok/s，官方說約是 Kimi K3.1 在 NVIDIA GB300 上的三倍。權重尚未釋出，目前只能走 API。"
+        }
+      ],
+      "url": "https://www.minimax.io/blog/m4",
+      "link": {
+        "url": "https://www.minimax.io/blog/m4",
+        "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+        "site": "MiniMax Research",
+        "description": "2026 年 12 月 3 日：2.74 兆總參數、66B 激活、100 萬 token 上下文；用 MSA2 稀疏注意力與 MFlashKV 把 KV 快取放到 SSD，權重將於數週內開源。"
+      }
+    },
+    {
+      "label": "NSA 要國安系統立刻換密碼",
+      "points": [
+        "12 月 1 日 NSA 發公告，要求國安系統擁有者與供應商立即加速轉向後量子密碼",
+        "理由是幾家前沿 AI 實驗室主動揭露了會影響現行部分密碼系統安全的發現",
+        "韌體簽章與硬體信任根最難換，沒有及早設計，之後可能整台換掉"
+      ],
+      "lines": [
+        {
+          "say": "第二件，美國國安局發公告，要國安系統立刻加速轉向後量子密碼。",
+          "show": "第二件，美國國安局（NSA）12 月 1 日發公告，要求國安系統的擁有者與供應商立即加速轉向後量子密碼（PQC）。"
+        },
+        {
+          "say": "理由很不尋常：幾家前沿 AI 實驗室主動揭露，找到會影響現行部分密碼安全的東西。韌體簽章跟硬體信任根最難換，晚做可能整台換掉。",
+          "show": "理由很不尋常：幾家前沿 AI 實驗室主動向美國政府揭露，發現了會影響現行部分密碼系統安全的東西。公告特別點名韌體簽章與硬體信任根最難換，沒有及早做抗量子設計，之後可能得整台換掉。"
+        },
+        {
+          "say": "巧的是 M四 的技術報告也寫，模型打破好幾個同儕審查過、過去沒有公開攻擊方法的現代密碼；Cloudflare 執行長說兩件事無關。",
+          "show": "巧的是 M4 的技術報告也寫：研發期間模型打破多個經同儕審查、過去沒有公開攻擊方法的現代密碼。Cloudflare 執行長說兩件事無關，不硬湊因果。"
+        }
+      ],
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "link": {
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+        "site": "National Security Agency",
+        "description": "2026 年 12 月 1 日公告：延後現代化會曝露敏感資訊、拉高成本、打斷關鍵任務系統，要求國安系統立即加速轉向後量子密碼。"
+      }
+    },
+    {
+      "label": "CellGemma 用一張顯示卡做虛擬藥篩",
+      "points": [
+        "Google DeepMind 開源 CellGemma，預測人體細胞對藥物的反應，讓研究者在進實驗室前先做虛擬篩選",
+        "基於 Gemma 4 E4B，單張工作站顯示卡可跑；給人類基因近 2 萬個專屬 token，把細胞寫成一串「基因句子」",
+        "權重可從 Hugging Face 下載；HN 討論提醒，幾個對照模型連平均基線都沒打敗"
+      ],
+      "lines": [
+        {
+          "say": "第三件，Google DeepMind 開源 CellGemma，進實驗室前，先在電腦裡預測細胞對藥物的反應。",
+          "show": "第三件，Google DeepMind 開源 CellGemma，預測人體細胞對藥物的反應，讓研究者在進實驗室前先做虛擬篩選。"
+        },
+        {
+          "say": "它基於 Gemma 四 E四B，一張顯示卡就能跑；關鍵是給人類基因近兩萬個專屬 token。",
+          "show": "它基於 Gemma 4 E4B，單張工作站顯示卡就能跑；關鍵是給人類基因近 2 萬個專屬 token，把每個細胞寫成一串「基因句子」。"
+        },
+        {
+          "say": "不過 Hacker News 上有人提醒，幾個對照模型連平均基線都沒打敗，這領域還很粗糙。",
+          "show": "不過 HN 討論提醒，幾個對照模型連平均基線（mean baseline）都沒打敗，這個領域的進步還很粗糙。"
+        }
+      ],
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "link": {
+        "url": "https://deepmind.google/models/gemma/cellgemma/",
+        "title": "CellGemma — Google DeepMind",
+        "site": "Google DeepMind",
+        "description": "基於 Gemma 4 E4B 的生物基礎模型，預測細胞對藥物的反應；內建近 2 萬個人類基因 token，單張顯示卡可跑大型虛擬篩選，權重已在 Hugging Face 釋出。"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "今天就留一句話：拉開差距的，常常不是更大的機器，而是更聰明的擺法。",
+      "show": "今天就留一句話：真正拉開差距的，常常不是更大的機器，而是更聰明的擺法。"
+    },
+    {
+      "say": "週五了，這一週辛苦了。我是艾琳，明天早上見。",
+      "show": "週五了，這一週辛苦了，週末好好休息。我是艾琳，明天早上見。"
+    }
+  ]
+}

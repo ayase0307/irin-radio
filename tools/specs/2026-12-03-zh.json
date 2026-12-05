@@ -1,0 +1,112 @@
+{
+  "title": "Gemini 4 Live 壓進半秒，Amazon Ergo 殺進開源戰場",
+  "opening": [
+    {
+      "say": "守富，早安，我是艾琳。今天是十二月三號，星期四。",
+      "show": "守富，早安，我是艾琳。今天是 12 月 3 號，星期四。"
+    },
+    {
+      "say": "今天圈子裡在比快：語音壓進半秒，開源權重冒出美國黑馬。",
+      "show": "今天圈子裡在比快：語音模型把回應壓進半秒，開源權重也冒出美國黑馬。"
+    }
+  ],
+  "news": [
+    {
+      "label": "語音延遲砍到零點三九秒",
+      "points": [
+        "Google 12 月 2 日發布 Gemini 4 Live 與 Gemini 4 Live Translate",
+        "端到端音訊模型，首次出聲延遲 0.39 秒，比上一代快三倍以上",
+        "高思考模式下 τ-Voice 2.0 從 65.1% 升到 79.6%；翻譯起始延遲 3.2 秒降到 1.83 秒"
+      ],
+      "lines": [
+        {
+          "say": "第一件，Google 發布 Gemini 四 Live，語音延遲從一秒多壓到零點三九秒。",
+          "show": "第一件，Google 發布 Gemini 4 Live，把語音延遲從一秒多壓到 0.39 秒。"
+        },
+        {
+          "say": "過去的語音助理是三段接力，先聽、再想、再開口；它改成聲音進、聲音出，等待砍掉三倍以上。",
+          "show": "過去的語音助理是三段接力：先語音轉文字、再交給語言模型想、最後文字轉語音；Gemini 4 Live 改成聲音進、聲音出，直接把等待砍掉三倍以上。"
+        },
+        {
+          "say": "高思考模式下，代理式客服任務從六成五拉到近八成；翻譯版開頭等待也從三點二秒降到一點八秒，涵蓋七十多種語言。眼鏡十二月十號上架。",
+          "show": "高思考模式下，代理式客服任務（τ-Voice 2.0）從 65.1% 拉到 79.6%；翻譯版起始延遲從 3.2 秒降到 1.83 秒，涵蓋 70 多種語言。搭配的智慧眼鏡 12 月 10 日上架。"
+        }
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "link": {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+        "site": "Google Blog",
+        "description": "2026 年 12 月 2 日：端到端即時音訊，支援 70 多種語言、2000 多種聲音、主動式視訊與智慧眼鏡。"
+      }
+    },
+    {
+      "label": "Ergo 空降美國開放權重第一",
+      "points": [
+        "Amazon 在 re:Invent 發布 Ergo：1.1T 參數、每 token 激活 55B、最長 1M 上下文",
+        "Artificial Analysis 給 38 分，是美國開放權重模型最高分，僅次於 Kimi K3.1 Pro",
+        "代價是每個任務約 139K 輸出 token，對照 GPT-6.1 Terra 約 11K"
+      ],
+      "lines": [
+        {
+          "say": "第二件，Amazon 在年度大會上丟出 Ergo，一點一兆參數，每個字只動用五百五十億。",
+          "show": "第二件，Amazon 在 re:Invent 大會發布 Ergo：1.1T 參數、每個 token 激活 55B、最長 100 萬 token 上下文。"
+        },
+        {
+          "say": "它在 Artificial Analysis 拿到三十八分，是美國開放權重裡最高的，只輸給 Kimi K三點一 Pro。",
+          "show": "它在 Artificial Analysis 拿到 38 分，是美國開放權重模型裡最高分，只輸給 Kimi K3.1 Pro。"
+        },
+        {
+          "say": "代價也很直白：一個任務要吐十三萬九千個輸出 token，是對手的十幾倍。開放權重，這次是用算力換來的。",
+          "show": "但代價很直白：每個任務約 139K 輸出 token，對照 GPT-6.1 Terra 約 11K。開放權重，這次是用算力換來的。"
+        }
+      ],
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "link": {
+        "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+        "title": "Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+        "site": "Latent Space · AI News",
+        "description": "2026 年 12 月 1 日：Ergo 以 1.1T 參數、55B 激活、1M 上下文拿下美國開放權重最高分 38，僅次於 Kimi K3.1 Pro。"
+      }
+    },
+    {
+      "label": "外殼管得越少反而越強",
+      "points": [
+        "微軟研究院 12 月 1 日論文 Freehand：把苦澀教訓帶到 agent harness",
+        "只給模型 shell、自有記憶、計量表，其餘決策交給它自己",
+        "五領域、三模型家族、11 個設定全勝第一方 harness，平均高 5.1 分、成本低 49%"
+      ],
+      "lines": [
+        {
+          "say": "第三件，微軟研究院的 Freehand，把苦澀教訓搬到了代理外殼上。",
+          "show": "第三件，微軟研究院的 Freehand，把苦澀教訓（The Bitter Lesson）搬到了 agent 外殼（harness）上。"
+        },
+        {
+          "say": "主流做法是先把提示詞、工具、逾時、記憶壓縮全部寫死；這些規定對弱模型是拐杖，對前沿模型卻是籠子。",
+          "show": "主流做法是先把提示詞、工具組、逾時、記憶壓縮門檻全部寫死；論文說，這些規定對弱模型是拐杖，對前沿模型卻是籠子。"
+        },
+        {
+          "say": "只給它一個 shell、一份記憶、一個計量表，五個領域、十一個設定全贏，平均高五點一分，成本低四成九。",
+          "show": "只給模型一個 shell、一份自己的記憶、一個計量表，其餘讓它自己決定；結果 5 個領域、11 個設定全贏 Codex、Claude Code、Gemini CLI，平均高 5.1 分、成本低 49%。"
+        }
+      ],
+      "url": "https://arxiv.org/abs/2612.02442",
+      "link": {
+        "url": "https://arxiv.org/abs/2612.02442",
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "site": "arXiv · Microsoft Research",
+        "description": "2026 年 12 月 1 日論文：只給模型 shell、記憶與計量表，其餘交給它決定；在 5 個領域、3 個前沿模型家族共 11 個設定全勝第一方 harness，平均高 5.1 分、成本低 49%，程式碼已開源。"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "今天就留一句話：當模型越強，最好的外殼，是替它做最少決定的那一個。",
+      "show": "今天就留一句話：當模型越來越強，最好的外殼，是替它做最少決定的那一個。"
+    },
+    {
+      "say": "臺北早上有點涼，出門加件外套。我是艾琳，明天早上見。",
+      "show": "臺北早上有點涼，出門加件外套。我是艾琳，明天早上見。"
+    }
+  ]
+}
