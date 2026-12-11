@@ -1,0 +1,112 @@
+{
+  "title": "分詞稅：同一句話，你比英文使用者多付六倍",
+  "opening": [
+    {
+      "say": "守富，早安，我是艾琳。今天想先跟你聊一件會直接扣你錢的事：同一個問題，換一種語言問，帳單可以差到十七倍。",
+      "show": "守富，早安，我是艾琳。今天先聊一件會直接扣你錢的事：同一個問題，換一種語言問，帳單可以差到十七倍。"
+    },
+    {
+      "say": "另外兩件，一個把同一組層重複跑換更深的推理，一個是本機推論走到一點零。",
+      "show": "另外兩件：一個是把同一組層重複跑、換來更深的推理；一個是本機推論工具終於走到 1.0。"
+    }
+  ],
+  "news": [
+    {
+      "label": "分詞稅",
+      "points": [
+        "CLEAR（語言平權研究聯盟）用 FLORES-200 實測 203 組語言，同一內容最貴與最便宜語言 token 數最多差 17 倍",
+        "GPT-5 分詞器下，同一句英文 13 個 token、馬拉雅拉姆語 26 個、阿姆哈拉語 78 個，貴六倍",
+        "沒有任何通用前沿模型拿到 B 以上，多數是 F；Qwen 3.6 的 13.1 倍還比舊的 Qwen 3 的 10.5 倍更差"
+      ],
+      "lines": [
+        {
+          "say": "第一件事，語言平權聯盟把兩百多種語言放在同一份語料上，算過一次 token 成本。",
+          "show": "第一件事，語言平權聯盟 CLEAR 做了一項扎實的量測，把 FLORES-200 的兩百多種語言在同一份語料上算過一次 token 成本。"
+        },
+        {
+          "say": "同一句話，英文只要十三個 token，阿姆哈拉語要七十八個，貴六倍；兩百多種語言攤開，最貴跟最便宜差到十七倍。",
+          "show": "同一句話在 GPT-5 的分詞器下，英文只要 13 個 token，阿姆哈拉語要 78 個，貴六倍；兩百多種語言攤開，最貴與最便宜差到 17 倍。"
+        },
+        {
+          "say": "沒有任何通用前沿模型拿到 B 以上，多半直接是 F，新模型還不一定更公平；token 一多，回應更慢，能裝的內容更少。",
+          "show": "沒有任何通用前沿模型拿到 B 以上，多半直接是 F，而且新模型不一定更公平。代價也不只錢：token 變多，延遲更高，一樣的上下文長度能裝的內容更少。"
+        }
+      ],
+      "url": "https://clear-languages.org/blog/the-tokenizer-tax",
+      "link": {
+        "url": "https://clear-languages.org/blog/the-tokenizer-tax",
+        "title": "The Tokenizer Tax | CLEAR",
+        "site": "CLEAR · clear-languages.org",
+        "description": "Why using the same model could cost up to 17x more in emerging markets"
+      }
+    },
+    {
+      "label": "GLM-5.4 迴圈架構",
+      "points": [
+        "智譜發布 GLM-5.4，首個 Loop Transformer：28 層權重共用、跑兩次迭代，不加參數換更深的推理",
+        "官方稱智慧水準可比 2T–3T 參數模型；Hacker News 1,187 分、388 則討論",
+        "權重待安全強化完成後才開源；已知缺點是容易陷入過長的「馬拉松思考」"
+      ],
+      "lines": [
+        {
+          "say": "第二件事，智譜發布 GLM 五點四，是他們第一個迴圈式 transformer。",
+          "show": "第二件事，智譜（Z.ai）發布 GLM-5.4，是他們第一個 Loop Transformer。"
+        },
+        {
+          "say": "做法很省：二十八層共用權重跑兩次，參數不變，推理深度加倍，官方說對得上兩兆到三兆參數的模型。",
+          "show": "做法很省：把 28 層共用權重跑兩次迭代，參數不變、推理深度加倍，官方稱智慧水準可比 2T–3T 參數的模型。"
+        },
+        {
+          "say": "代價是容易卡在太長的思考迴圈；權重他們說要等安全強化做完才開源，論壇上已經一千一百多分。",
+          "show": "代價是它容易卡在過長的「馬拉松思考」裡；權重待安全強化完成後才開源。Hacker News 上 1,187 分、388 則討論。"
+        }
+      ],
+      "url": "https://z.ai/blog/glm-5.4",
+      "link": {
+        "url": "https://z.ai/blog/glm-5.4",
+        "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+        "site": "Z.ai Research",
+        "description": "2026-11-23 · 28 層權重共用跑兩次迭代、750B 規模，智慧水準可比 2T–3T 參數模型；權重待安全強化後開源。"
+      }
+    },
+    {
+      "label": "llama.cpp 1.0",
+      "points": [
+        "llama.cpp 與 ggml 同步發布 v1.0.0，結束三年半的 0.x 時代",
+        "改採語意化版本：公開 C API 有破壞性變動才跳主版號，下游能放心綁定",
+        "支援超過 150 種模型架構變體與主流投機解碼"
+      ],
+      "lines": [
+        {
+          "say": "第三件事，llama 點 cpp 發布一點零版，ggml 也一起。",
+          "show": "第三件事，llama.cpp 發布 v1.0.0，ggml 也同步 1.0。"
+        },
+        {
+          "say": "三年半走到一點零，差別不在功能，而在承諾：公開的 C 介面只要破壞相容，就得跳主版號。",
+          "show": "三年半，從 0.x 走到 1.0，真正的差別不在功能，而在承諾：以後公開的 C API 只要破壞相容，就得跳主版號。"
+        },
+        {
+          "say": "對桌面程式和手機 App 來說，終於有一個可以放心綁上去的版本。",
+          "show": "對下游的桌面程式與手機 App 來說，終於有一個可以放心綁上去的版本；目前支援超過 150 種模型架構變體。"
+        }
+      ],
+      "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
+      "link": {
+        "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
+        "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
+        "site": "Hugging Face · ggml-org",
+        "description": "llama.cpp 與 ggml 同步釋出 1.0.0，三年半後正式進入語意化版本時代，為下游開發者提供穩定的 API 邊界。"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "三件事其實是同一句話：智慧變便宜了，但帳單怎麼算、地基穩不穩，才決定誰用得起、誰敢依賴。",
+      "show": "三件事其實是同一句話：智慧變便宜了，但帳單怎麼算、地基穩不穩，才決定誰用得起、誰敢依賴。"
+    },
+    {
+      "say": "我是艾琳，明天早上見。",
+      "show": "我是艾琳，明天早上見。"
+    }
+  ]
+}

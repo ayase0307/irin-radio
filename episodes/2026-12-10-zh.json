@@ -1,0 +1,229 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-10",
+ "lang": "zh",
+ "title": "AI 同事報到：它有自己的信箱和行事曆",
+ "opening": [
+  {
+   "say": "守富，早安，我是艾琳。今天是十二月十號，星期四。",
+   "show": "守富，早安，我是艾琳。今天是 12 月 10 號，星期四。"
+  },
+  {
+   "say": "今天三件事：AI 開始有自己的信箱、一個模型三個榜單三個名次，還有提示詞為什麼越少越聰明。",
+   "show": "今天三件事：AI 開始有自己的信箱、一個模型在三個榜單拿到三個名次，還有提示詞為什麼越少越聰明。"
+  }
+ ],
+ "news": [
+  {
+   "label": "AI 同事報到",
+   "points": [
+    "Google 12/9 把 Gemini agent 推進 Workspace 並全球開放，同時推出專職 agent「minis」",
+    "team mini 有自己的公司信箱、Drive、Calendar，還有一台雲端電腦",
+    "新 mini 從零權限開始，要像帶新人一樣分享資料夾、轉寄信件，它才看得到"
+   ],
+   "lines": [
+    {
+     "say": "第一件，Google 把 agent 直接做成同事。",
+     "show": "第一件，Google 把 agent 直接做成同事。"
+    },
+    {
+     "say": "昨天開始，Gemini agent 進到 Workspace 全球開放，還多一種叫 mini 的專職 agent。",
+     "show": "12/9 起，Gemini agent 進到 Workspace 全球開放，還多一種叫 minis 的專職 agent。"
+    },
+    {
+     "say": "團隊的 mini 有自己的公司信箱、雲端硬碟、行事曆，還有一台雲端電腦；它從零權限開始，你得帶新人一樣分享資料夾，它才看得到。",
+     "show": "team mini 有自己的公司信箱、Drive、Calendar，還有一台雲端電腦；它從零權限開始，你得像帶新人一樣分享資料夾，它才看得到。"
+    }
+   ],
+   "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+   "link": {
+    "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+    "title": "Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace",
+    "site": "Google Workspace Blog",
+    "description": "Gemini agent 進駐 Gmail、Docs、Drive 與 Chat；team mini 有自己的信箱、行事曆與雲端電腦，從零權限開始，像新人一樣被帶進來。"
+   }
+  },
+  {
+   "label": "三個榜單三個名次",
+   "points": [
+    "Nano Banana 3 在 LMArena 多圖編輯衝到第 2（1498 分），純文生圖只排第 7",
+    "Artificial Analysis 文生圖榜給第 4；HN 討論 1260 分、575 則留言",
+    "HN 網友盲測 60 張圖、累積 13 萬票，v3 對 2.1 勝率約 60%"
+   ],
+   "lines": [
+    {
+     "say": "第二件，同一個模型，三個榜單給三個名次。",
+     "show": "第二件，同一個模型，三個榜單給三個名次。"
+    },
+    {
+     "say": "Nano Banana 三在 LMArena 多圖編輯衝到第二，純文字生圖只排第七；另一個評測網站的文生圖榜給第四。",
+     "show": "Nano Banana 3 在 LMArena 多圖編輯衝到第 2（1498 分），純文生圖只排第 7；Artificial Analysis 文生圖榜給第 4。"
+    },
+    {
+     "say": "原因是題目組成和投票的人不一樣。社群上有人做六十張圖盲測、十三萬票，勝率約六成。強不強，要先問是哪一種強。",
+     "show": "原因是題目組成與投票族群不同。HN 網友盲測 60 張圖、累積 13 萬票，v3 對 2.1 勝率約 60%——強不強，要先問是哪一種強。"
+    }
+   ],
+   "url": "https://news.ycombinator.com/item?id=50810966",
+   "link": {
+    "url": "https://news.ycombinator.com/item?id=50810966",
+    "title": "Nano Banana 3 | Hacker News",
+    "site": "Hacker News",
+    "description": "1260 分、575 則留言的討論串：有人拿 60 張圖做盲測，v3 對 2.1 勝率約六成，也有人實測畫圖示終於畫對。"
+   }
+  },
+  {
+   "label": "規則越少越聰明",
+   "points": [
+    "Claude Code 砍掉八成以上系統提示，寫程式的成績完全沒掉",
+    "叫它「最後再確認一次」：精度一樣，成本多約 23%",
+    "每一步都插一個 AI 檢查：精度沒升，成本多約 89%"
+   ],
+   "lines": [
+    {
+     "say": "第三件，跟我們每天寫提示詞很有關。",
+     "show": "第三件，跟我們每天寫提示詞很有關。"
+    },
+    {
+     "say": "Claude 官方整理了一份反模式清單：Claude Code 自己把系統提示砍掉八成以上，寫程式的成績完全沒掉。",
+     "show": "Claude 官方整理了 agent 反模式清單：Claude Code 自己砍掉八成以上系統提示，寫程式的成績完全沒掉。"
+    },
+    {
+     "say": "兩種浪費：叫它最後再確認一次，精度一樣、成本多兩成三；每步插一個 AI 檢查，精度沒升、成本多近九成。正解是收尾只確認一次目標有沒有達成。",
+     "show": "兩種浪費：叫它「最後再確認一次」，精度一樣、成本多約 23%；每步插一個 AI 檢查，精度沒升、成本多約 89%。正解是收尾只確認一次目標有沒有達成。"
+    }
+   ],
+   "url": "https://x.com/studio_yebisu/status/2130760455698460715",
+   "link": {
+    "url": "https://x.com/studio_yebisu/status/2130760455698460715",
+    "title": "モデルが賢くなったらルールは最小限でいい",
+    "site": "X / StudioYebisu",
+    "description": "把 Claude 官方 agent harness 反模式整理成三大類九個 NG：重複確認、過細步驟、強制分工，幾乎都只讓成本上升而精度不變。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今天留一句話：工具越懂事，你越該少管事；把目標講清楚，剩下的交給它。",
+   "show": "今天留一句話：工具越懂事，你越該少管事；把目標講清楚，剩下的交給它。"
+  },
+  {
+   "say": "星期四，記得替自己留一點空白。我是艾琳，明天早上見。",
+   "show": "星期四，記得替自己留一點空白。我是艾琳，明天早上見。"
+  }
+ ],
+ "seconds": 106.56,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.824,
+   "show": "守富，早安，我是艾琳。今天是 12 月 10 號，星期四。",
+   "part": 0
+  },
+  {
+   "start": 6.124,
+   "end": 15.606,
+   "show": "今天三件事：AI 開始有自己的信箱、一個模型在三個榜單拿到三個名次，還有提示詞為什麼越少越聰明。",
+   "part": 0
+  },
+  {
+   "start": 15.906,
+   "end": 19.459,
+   "show": "第一件，Google 把 agent 直接做成同事。",
+   "part": 1
+  },
+  {
+   "start": 19.759,
+   "end": 26.603,
+   "show": "12/9 起，Gemini agent 進到 Workspace 全球開放，還多一種叫 minis 的專職 agent。",
+   "part": 1
+  },
+  {
+   "start": 26.903,
+   "end": 38.71,
+   "show": "team mini 有自己的公司信箱、Drive、Calendar，還有一台雲端電腦；它從零權限開始，你得像帶新人一樣分享資料夾，它才看得到。",
+   "part": 1
+  },
+  {
+   "start": 39.01,
+   "end": 43.111,
+   "show": "第二件，同一個模型，三個榜單給三個名次。",
+   "part": 2
+  },
+  {
+   "start": 43.411,
+   "end": 53.364,
+   "show": "Nano Banana 3 在 LMArena 多圖編輯衝到第 2（1498 分），純文生圖只排第 7；Artificial Analysis 文生圖榜給第 4。",
+   "part": 2
+  },
+  {
+   "start": 53.664,
+   "end": 64.74,
+   "show": "原因是題目組成與投票族群不同。HN 網友盲測 60 張圖、累積 13 萬票，v3 對 2.1 勝率約 60%——強不強，要先問是哪一種強。",
+   "part": 2
+  },
+  {
+   "start": 65.04,
+   "end": 68.07,
+   "show": "第三件，跟我們每天寫提示詞很有關。",
+   "part": 3
+  },
+  {
+   "start": 68.37,
+   "end": 78.427,
+   "show": "Claude 官方整理了 agent 反模式清單：Claude Code 自己砍掉八成以上系統提示，寫程式的成績完全沒掉。",
+   "part": 3
+  },
+  {
+   "start": 78.727,
+   "end": 93.277,
+   "show": "兩種浪費：叫它「最後再確認一次」，精度一樣、成本多約 23%；每步插一個 AI 檢查，精度沒升、成本多約 89%。正解是收尾只確認一次目標有沒有達成。",
+   "part": 3
+  },
+  {
+   "start": 93.577,
+   "end": 100.473,
+   "show": "今天留一句話：工具越懂事，你越該少管事；把目標講清楚，剩下的交給它。",
+   "part": 4
+  },
+  {
+   "start": 100.773,
+   "end": 106.259,
+   "show": "星期四，記得替自己留一點空白。我是艾琳，明天早上見。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.0,
+   "end": 15.606
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.906,
+   "end": 38.71
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 39.01,
+   "end": 64.74
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 65.04,
+   "end": 93.277
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 93.577,
+   "end": 106.259
+  }
+ ],
+ "made_at": "2026-12-10T09:49:13+08:00"
+}

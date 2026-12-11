@@ -1,0 +1,104 @@
+{
+  "title": "AI 拆了後量子加密的地基，也自己踩了煞車",
+  "opening": [
+    {
+      "say": "守富，早安，我是艾琳。今天是十二月一號，星期二。",
+      "show": "守富，早安，我是艾琳。今天是 12 月 1 號，星期二。"
+    },
+    {
+      "say": "今天的主線很特別：AI 第一次動手去拆後量子加密的地基，卻也在同一天替自己踩了煞車。",
+      "show": "今天的主線很特別：AI 第一次真的動手去拆後量子加密的地基，卻也在同一天替自己踩了煞車。"
+    }
+  ],
+  "news": [
+    {
+      "label": "晶格密碼學被動搖",
+      "points": [
+        "Anthropic 11 月 30 日公開四篇晶格密碼學論文，附 Lean 形式化證明供逐行複查",
+        "提出量子、準多項式時間演算法，針對 module lattice（ML-KEM／ML-DSA 的基礎）",
+        "CIRG 評估：對現行參數需天文級算力（galactic），實務不可行，建議照原計畫遷移"
+      ],
+      "lines": [
+        {
+          "say": "Anthropic 在十一月三十號公開四篇晶格密碼學的論文，主題是後量子加密裡最核心的那類數學難題。",
+          "show": "Anthropic 在 11 月 30 號公開四篇晶格密碼學（lattice cryptography）論文，主題是後量子加密裡最核心的那類數學難題。"
+        },
+        {
+          "say": "他們給出的量子演算法不算快，但參數放大時，安全性成長的速度比學界原本相信的慢得多；而且每一篇都附上形式化證明，可以用機器逐行複查。",
+          "show": "他們給出的量子演算法不算快，但參數放大時，安全性成長的速度比學界原本相信的慢得多；而且每一篇都附上 Lean 形式化證明，數學家可以用機器逐行複查。"
+        },
+        {
+          "say": "不過，獨立的密碼事故審查小組評估，這個攻擊對現行標準需要天文等級的算力，實務上完全不可行，建議照原計畫遷移。",
+          "show": "不過，獨立組成的密碼事故審查小組（CIRG）評估：這個攻擊對現行標準需要天文等級的算力（galactic），實務上完全不可行，建議照原計畫遷移。"
+        }
+      ],
+      "url": "https://cirg.org/statements/1/",
+      "link": {
+        "url": "https://cirg.org/statements/1/",
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography — CIRG",
+        "site": "CIRG · 密碼事故審查小組",
+        "description": "CIRG 初步評估：Anthropic 的量子準多項式時間演算法對 ML-KEM／ML-DSA 參數而言成本屬「galactic」等級，不影響現行標準，建議持續遷移 PQC。"
+      }
+    },
+    {
+      "label": "前沿訓練先停六週",
+      "points": [
+        "X 上整理：Anthropic 把下一代模型的預訓練延後至少六週，最快明年一月",
+        "同時提出「等待期」構想，先在公司內部試行 14 天",
+        "達里奧．阿莫戴同日發表〈We Must Pace the Frontier, Part 2〉"
+      ],
+      "lines": [
+        {
+          "say": "第二件，同一家公司在踩煞車。X 上有人整理，Anthropic 把下一代模型的預訓練延後至少六個星期，最快明年一月。",
+          "show": "第二件，同一家公司在踩煞車：Anthropic 把下一代模型的預訓練延後至少六週，最快等到明年一月。"
+        },
+        {
+          "say": "他們還提出一個叫等待期的構想，先在公司內部試行十四天；達里奧．阿莫戴也寫了我們必須放慢前沿第二篇，講的是同一件事：風險大小，取決於建造者怎麼選。",
+          "show": "同時提出「等待期」構想，先在公司內部試行 14 天；達里奧．阿莫戴（Dario Amodei）也發表〈We Must Pace the Frontier, Part 2〉，講的還是同一件事：風險的大小，取決於建造它的人怎麼選。"
+        }
+      ],
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "link": {
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "title": "Dario Amodei — We Must Pace the Frontier, Part 2",
+        "site": "darioamodei.com",
+        "description": "2026 年 11 月長文：風險不是擲骰子，而是建造者的選擇；文中討論放慢前沿訓練與等待期，以讓安全措施追上能力。"
+      }
+    },
+    {
+      "label": "找漏洞變成技能包",
+      "points": [
+        "Claude-BugHunter 單日 +1,516 星，現約 3 萬星",
+        "內含 85 個技能、16 個 slash command、681 份已公開報告整理成 24 類漏洞",
+        "老手怎麼判斷、怎麼問，可以寫成代理照著跑的技能"
+      ],
+      "lines": [
+        {
+          "say": "第三件，找漏洞這件事，開始被包成技能。一個叫 Claude 找漏洞的技能包，一天就多了一千五百多顆星，現在三萬多顆。",
+          "show": "第三件，找漏洞這件事開始被包成技能：Claude-BugHunter 單日 +1,516 星，現在約 3 萬星。"
+        },
+        {
+          "say": "裡面有八十五個技能、十六個指令，把六百多份公開的漏洞報告整理成二十四類。老手怎麼判斷，現在可以寫下來，交給代理照著跑。",
+          "show": "裡面有 85 個技能、16 個 slash command，把 681 份已公開報告整理成 24 類漏洞；老手怎麼判斷、怎麼問，現在可以直接寫下來交給代理照著跑。"
+        }
+      ],
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "link": {
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "title": "elementalsouls/Claude-BugHunter",
+        "site": "GitHub",
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work: 85 skills、16 slash commands、681 份 disclosed-report 範式，涵蓋 24 類漏洞。"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "所以今天就留一句話給你：這一次，AI 沒有先喊贏，而是先附上證明，再自己停下來等。",
+      "show": "所以今天就留一句話給你：這一次，AI 沒有先喊贏，而是先附上證明，再自己停下來等。"
+    },
+    {
+      "say": "臺北轉涼了，早餐配點熱的。我是艾琳，明天早上見。",
+      "show": "臺北轉涼了，早餐配點熱的。我是艾琳，明天早上見。"
+    }
+  ]
+}

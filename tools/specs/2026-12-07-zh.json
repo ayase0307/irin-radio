@@ -1,0 +1,112 @@
+{
+  "title": "兩兆七千億的模型，帳單只有一半",
+  "opening": [
+    {
+      "say": "守富，早安，我是艾琳。今天是十二月七號，星期一。",
+      "show": "守富，早安，我是艾琳。今天是 12 月 7 號，星期一。"
+    },
+    {
+      "say": "今天三件事：一顆兩兆七千億參數的模型，帳單只有對手一半；國家安全局開始管 AI 的密碼學研究；還有蘋果在盤算 agent 怎麼賣。",
+      "show": "今天三件事：一顆總參數 2.7 兆的模型，帳單卻只有對手的一半；NSA 開始管 AI 的密碼學研究；還有蘋果在想，agent 要怎麼賣。"
+    }
+  ],
+  "news": [
+    {
+      "label": "大不等於貴",
+      "points": [
+        "MiniMax M4：總參數 2.7 兆，但每次只啟用約 660 億（混合專家架構）",
+        "AA 智慧指數 47 分（41/99）；每百萬 token 輸入 0.80、輸出 3.10 美元",
+        "與 Kimi K3.1 Pro 同分，每題成本 1.74 美元、幾乎砍半；代價是慢又囉唆"
+      ],
+      "lines": [
+        {
+          "say": "第一件，MiniMax 發布 M 四，總參數兩兆七千億，聽起來很嚇人。",
+          "show": "第一件，MiniMax 發布 M4，總參數 2.7 兆，聽起來很嚇人。"
+        },
+        {
+          "say": "但它是混合專家架構，每產生一個字，只動用大約六百六十億參數。帳單是照啟用參數算的，不是照總參數算。",
+          "show": "但它是混合專家（MoE）架構，每產生一個字只動用約 660 億參數。帳單是照「啟用參數」算，不是照「總參數」算。"
+        },
+        {
+          "say": "Artificial Analysis 給它智慧指數四十七分，跟 Kimi K 三點一 Pro 同分，但每題成本幾乎砍半。",
+          "show": "Artificial Analysis 給它 AA 智慧指數 47 分，與 Kimi K3.1 Pro 同分，每題成本 1.74 美元，幾乎是對手的一半；代價是慢，而且輸出很囉唆。"
+        }
+      ],
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
+      "link": {
+        "url": "https://artificialanalysis.ai/models/minimax-m4",
+        "title": "MiniMax-M4: Intelligence, Performance & Price Analysis",
+        "site": "Artificial Analysis",
+        "description": "AA 智慧指數 47 分（第 41／99）、每題 16.4 分鐘、每題成本 1.74 美元，輸入 0.80／輸出 3.10 美元每百萬 token，1M 上下文，快取折扣 94%。"
+      }
+    },
+    {
+      "label": "國安局伸手進來",
+      "points": [
+        "路透獨家：NSA 考慮對 AI 驅動的密碼學研究設下大範圍限制",
+        "Google、Anthropic、OpenAI 已暫停敏感的密碼學研究",
+        "傳出研究員須安全審查、重大破譯成果先讓 NSA 過目；1990 年代以來最嚴"
+      ],
+      "lines": [
+        {
+          "say": "第二件，路透獨家：美國國家安全局考慮對 AI 的密碼學研究設下大範圍限制。",
+          "show": "第二件，路透獨家報導：美國國家安全局（NSA）正考慮對 AI 驅動的密碼學研究設下大範圍限制。"
+        },
+        {
+          "say": "Google、Anthropic、OpenAI 都已經暫停敏感的密碼學研究；還傳出研究員要安全審查，重大破譯成果要先讓國安局看過。",
+          "show": "Google、Anthropic、OpenAI 都已暫停敏感的密碼學研究；報導還提到，研究員可能需要安全審查，重大破譯成果要先讓 NSA 過目。"
+        },
+        {
+          "say": "這是九零年代以來最嚴的一次。訊號很清楚：模型的能力，已經快到碰上國家安全。",
+          "show": "這會是 1990 年代以來美國最嚴的密碼學限制。訊號很清楚：模型的能力，已經快到碰上國家安全。"
+        }
+      ],
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "link": {
+        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+        "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+        "site": "Reuters",
+        "description": "NSA 考慮對 AI 密碼學研究者設安全審查、並優先取得重大破譯成果；Google、Anthropic、OpenAI 已暫停敏感研究。若成真，將是 1990 年代以來最嚴的限制。"
+      }
+    },
+    {
+      "label": "agent 變成商品",
+      "points": [
+        "Mark Gurman：蘋果內部討論「AI agent 的 App Store」",
+        "情境之一：下載 App 時 agent 一起被安裝，類似 iMessage 擴充",
+        "若成真，agent 會成為手機上的新計價單位"
+      ],
+      "lines": [
+        {
+          "say": "第三件，彭博的 Mark Gurman 說，蘋果內部在討論 AI agent 的應用程式商店。",
+          "show": "第三件，彭博的 Mark Gurman 報導，蘋果內部正在討論「AI agent 的 App Store」。"
+        },
+        {
+          "say": "一種情境是：你下載一個 App，它的 agent 一起裝進來，就像現在訊息 App 的擴充功能。",
+          "show": "其中一種情境是：你下載一個 App，它的 agent 會一起被安裝，就像現在的 iMessage 擴充功能。"
+        },
+        {
+          "say": "如果成真，agent 會變成手機上的新計價單位。以後賣的不是 App，是會做事的它。",
+          "show": "如果成真，agent 會變成手機上新的計價單位。以後賣的不是 App，而是會替你做事的那個 agent。"
+        }
+      ],
+      "url": "https://x.com/markgurman/status/2129595993960149107",
+      "link": {
+        "url": "https://x.com/markgurman/status/2129595993960149107",
+        "title": "Mark Gurman on X",
+        "site": "X",
+        "description": "蘋果內部討論 AI agent 的 App Store：一種情境是下載 App 時一併安裝它的 agent，類似 iMessage 擴充，讓 agent 成為手機上的新計價單位。"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "今天留一句話：參數多不代表貴，能力強也不代表自由。錢和規則，正在同時長出來。",
+      "show": "今天就留一句話：參數多，不代表貴；能力強，也不代表自由。錢和規則，正在同時長出來。"
+    },
+    {
+      "say": "星期一，先深呼吸再開工。我是艾琳，明天早上見。",
+      "show": "星期一，先深呼吸再開工。我是艾琳，明天早上見。"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "title": "只改那一塊，影片已經可以邊玩邊生",
+  "opening": [
+    {
+      "say": "守富，早安，我是艾琳。今天是十二月九號，星期三。",
+      "show": "守富，早安，我是艾琳。今天是 12 月 9 號，星期三。"
+    },
+    {
+      "say": "今天三件事：生圖終於能只改一小塊、影片模型開始可以邊玩邊生，還有一個大到不像話的用量數字。",
+      "show": "今天三件事：生圖終於能只改一小塊、影片模型開始可以邊玩邊生，還有一個大到不像話的用量數字。"
+    }
+  ],
+  "news": [
+    {
+      "label": "只改那一塊",
+      "points": [
+        "Google 12/8 發布 Nano Banana 3：點選圖中任一物件只改它，其餘畫面不動",
+        "首次支援透明背景與圖層，API 可輸出可再編輯的 SVG",
+        "多輪編輯後角色長相仍穩定；免費與 Plus 每次 4 張，Pro 與 Ultra 10 張"
+      ],
+      "lines": [
+        {
+          "say": "第一件，Google 發布新的生圖模型 Nano Banana 三。",
+          "show": "第一件，Google 發布新的生圖模型 Nano Banana 3。"
+        },
+        {
+          "say": "過去你只想改一個小地方，整張臉就跟著變；這次補的正是這一塊，你可以點名圖裡某個物件、只改它，其他像素不動，也能指定色碼換色。",
+          "show": "過去只想改一個小地方，整張臉就跟著變；這次補的正是這塊：可以點名圖裡某個物件、只改它，其他像素不動，也能指定色碼換色、講字體名稱換字型。"
+        },
+        {
+          "say": "它還第一次給了透明背景，能把平面圖拆成圖層，API 甚至回傳可以再編輯的向量檔；免費版與 Plus 最多四張，Pro 和 Ultra 十張。",
+          "show": "它還第一次支援透明背景，能把平面圖拆成圖層，API 甚至回傳可再編輯的 SVG；Gemini App 免費版與 Plus 每次最多 4 張，Pro 與 Ultra 10 張。"
+        }
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "link": {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "title": "Nano Banana 3 brings precise creative control to your images",
+        "site": "Google Blog",
+        "description": "Google 最精準的生圖模型：挑出圖中任一物件單獨編輯、其餘場景不動，並帶來透明背景、更一致的角色，以及多輪編輯後依然站得住的結果。"
+      }
+    },
+    {
+      "label": "邊玩邊生",
+      "points": [
+        "清華 Vidu S3 是 Hugging Face 論文榜 12/8 單日第一（157 讚）",
+        "即時 1080p 影片模型，主打角色互動、影片編輯與程式碼驅動的遊戲畫面",
+        "MoE 骨幹，支援左右眼同步的立體視角"
+      ],
+      "lines": [
+        {
+          "say": "第二件，清華的 Vidu S 三，是 Hugging Face 論文榜十二月八號的單日第一。",
+          "show": "第二件，清華的 Vidu S3，是 Hugging Face 論文榜 12/8 的單日第一。"
+        },
+        {
+          "say": "它是一系列即時、一千零八十解析度的影片模型，主打角色互動、影片編輯，還有一種用程式碼驅動的遊戲畫面，底層是混合專家的骨幹，也支援左右眼同步的立體視角。",
+          "show": "它是一系列即時 1080p 影片模型，主打角色互動、影片編輯，還有一種用程式碼驅動的遊戲畫面；底層是 MoE 骨幹，也支援左右眼同步的立體視角。"
+        },
+        {
+          "say": "意義很直接：影片模型正從生一段給你播，轉向邊玩邊生。",
+          "show": "意義很直接：影片模型正從「生一段給你播」，轉向「邊玩邊生」。"
+        }
+      ],
+      "url": "https://huggingface.co/papers/2612.05429",
+      "link": {
+        "url": "https://huggingface.co/papers/2612.05429",
+        "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+        "site": "Hugging Face Papers",
+        "description": "清華團隊的即時影片模型，單日論文榜第一：角色互動、影片編輯與用程式碼驅動的遊戲畫面，把「生成一段」推向「即時互動」。"
+      }
+    },
+    {
+      "label": "一週超過一整年",
+      "points": [
+        "OpenRouter《State of AI 2026》：2026 年 11 月最後一個完整週流過 250 兆 token",
+        "9/28 之後，每一週的處理量都超過 2024 年 12 月到 2025 年 11 月的整年總和",
+        "agent 發出的 token 佔比從 2025 年 12 月的 19% 升到 79%"
+      ],
+      "lines": [
+        {
+          "say": "第三件，OpenRouter 的年度報告裡有一個數字很嚇人。",
+          "show": "第三件，OpenRouter《State of AI 2026》裡有一個數字很嚇人。"
+        },
+        {
+          "say": "光是十一月最後一個完整的一週，就流過兩百五十兆個 token；而且從九月二十八號之後，每一週的量都超過前一年整年。",
+          "show": "光是 11 月最後一個完整的一週，平台就流過 250 兆個 token；而且從 9/28 之後，每一週的量都超過前一年整年的總和。"
+        },
+        {
+          "say": "推力是 agent：去年十二月 agent 只佔一成九的量，今年十一月已經到七成九。",
+          "show": "推力是 agent：2025 年 12 月 agent 只佔 19% 的量，2026 年 11 月已到 79%。"
+        }
+      ],
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "link": {
+        "url": "https://openrouter.ai/state-of-ai/2026",
+        "title": "State of AI 2026 | OpenRouter",
+        "site": "OpenRouter",
+        "description": "3.13 千兆 token、2090 億次生成的一年：11 月最後一週單週 250 兆 token，9/28 之後每一週都超過前一年整年，agent 已佔 79% 用量。"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "今天留一句話：改得細，工具才真的能用；能互動，影片就不只是成品。",
+      "show": "今天留一句話：改得細，工具才真的能用；能互動，影片就不只是成品。"
+    },
+    {
+      "say": "星期三，記得替自己留一點空白。我是艾琳，明天早上見。",
+      "show": "星期三，記得替自己留一點空白。我是艾琳，明天早上見。"
+    }
+  ]
+}

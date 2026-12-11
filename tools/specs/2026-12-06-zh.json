@@ -1,0 +1,112 @@
+{
+  "title": "AI 找到加密的裂縫，而差距長在模型外面",
+  "opening": [
+    {
+      "say": "守富，早安，我是艾琳。今天是十二月六號，星期日。",
+      "show": "守富，早安，我是艾琳。今天是 12 月 6 號，星期日。"
+    },
+    {
+      "say": "今天三件事：AI 找到真實世界的加密裂縫、競技場前三名被同一家包走、還有差距長在模型外面。",
+      "show": "今天三件事：AI 在真實世界的加密裡找到裂縫、競技場前三名被同一家包走，以及真正拉開差距的地方，其實在模型外面。"
+    }
+  ],
+  "news": [
+    {
+      "label": "裂縫一直都在，工具變了",
+      "points": [
+        "OpenAI 與 Anthropic 12/5 聯合聲明：測試未公開模型時，各自獨立發現現行加密的數學弱點",
+        "弱點本來就存在；不影響美國後量子標準，對大眾沒有立即威脅",
+        "自家系統遷移提前到 2027 上半年；HN 有人問是不是重新發現 NSA 2015 年就知道的攻擊"
+      ],
+      "lines": [
+        {
+          "say": "第一件，OpenAI 和 Anthropic 聯合聲明：測試還沒公開的模型時，各自找到現行加密的數學弱點。",
+          "show": "第一件，OpenAI 與 Anthropic 在 12 月 5 日聯合聲明：測試尚未公開的模型時，雙方各自獨立發現保護網際網路的部分加密技術存在弱點。"
+        },
+        {
+          "say": "弱點本來就存在，不是 AI 造的破口，也不影響美國的後量子標準，對一般人沒有立即威脅。",
+          "show": "這個弱點在數學底層、本來就存在，不是 AI 製造的破口；不影響美國的後量子加密標準，對一般大眾沒有立即威脅。"
+        },
+        {
+          "say": "真正的訊號是：兩家把遷移時程提前到二零二七年上半年。Hacker News 上有人問，這會不會只是重新發現國家安全局早就知道的攻擊？",
+          "show": "真正的訊號是：兩家把系統遷移到後量子加密的時程，從好幾年後提前到 2027 年上半年。Hacker News 上有人質疑：這會不會只是重新發現 NSA 在 2015 年就知道的攻擊？"
+        }
+      ],
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "link": {
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography | OpenAI",
+        "site": "OpenAI",
+        "description": "2026 年 12 月 5 日：兩家在測試未發布的模型時，各自獨立發現部分網際網路加密技術的弱點。弱點在數學底層、本來就存在，不影響 NIST 後量子標準，但兩家把自身系統遷移時程提前到 2027 上半年。"
+      }
+    },
+    {
+      "label": "前三名，同一個姓",
+      "points": [
+        "LMArena 文字競技場（924 萬票）：前三名全是 Google",
+        "Gemini 4 Carbon（High）1527 分居首，領先第二名 7 分",
+        "Anthropic 佔第 5 到第 10，整整六席"
+      ],
+      "lines": [
+        {
+          "say": "第二件，LMArena 最新快照，九百二十四萬票：前三名全是 Google。",
+          "show": "第二件，LMArena 文字競技場最新快照，累積 924 萬票：前三名全部是 Google。"
+        },
+        {
+          "say": "Gemini 四 Carbon 高階版一千五百二十七分居首；Anthropic 從第五到第十，整整六席。",
+          "show": "Gemini 4 Carbon（High）以 1527 分居首，比第二名高 7 分；但更有意思的是 Anthropic，第 5 到第 10 名整整六席都是它。"
+        },
+        {
+          "say": "一個在最前面，一個在中段排成一堵牆。每個位置都有人了。",
+          "show": "一個在最前面，一個在中段排成一堵牆。這張榜單說的是：現在不是誰最強，而是每個位置上，都已經有人。"
+        }
+      ],
+      "url": "https://arena.ai/leaderboard/chat/text",
+      "link": {
+        "url": "https://arena.ai/leaderboard/chat/text",
+        "title": "Text Arena: LLM Rankings & AI Model Benchmarks",
+        "site": "LMArena",
+        "description": "2026 年 11 月 22 日快照，924 萬票、427 個模型：Gemini 4 Carbon（High）1527 分居首，前三名皆為 Gemini 4 系列；Anthropic 佔第 5 至第 10 名六席。"
+      }
+    },
+    {
+      "label": "差距長在模型外面",
+      "points": [
+        "The Batch 第 382 期主軸：Agent Harness 工程，同步開一小時短課",
+        "Harness＝包在模型外面的程式：上下文、工具、護欄",
+        "新影片評測 VeriPhy 不給單一分數，給每一項量測與出錯的影格"
+      ],
+      "lines": [
+        {
+          "say": "第三件，The Batch 最新一期，主軸不是新模型，是 Agent Harness 工程。",
+          "show": "第三件，吳恩達團隊 The Batch 第 382 期，主軸不是新模型，而是 Agent Harness 工程，並同步開了一門約一小時的短課。"
+        },
+        {
+          "say": "Harness 就是包在模型外面的那層：給上下文、給工具、給護欄。模型是引擎，它是方向盤。",
+          "show": "Harness 是包在模型外面的那層程式：提供上下文、工具與護欄。講白話，模型是引擎，這一層才是方向盤與煞車。"
+        },
+        {
+          "say": "同一期還有一套影片評測，不給分數，給每一項量測和出錯的影格。能被複查，才談得上改進。",
+          "show": "同一期還介紹了新的影片評測 VeriPhy：不給單一分數，而是給每一項量測與出錯的影格範圍。能被複查，才談得上改進。"
+        }
+      ],
+      "url": "https://www.deeplearning.ai/the-batch/issue-382",
+      "link": {
+        "url": "https://www.deeplearning.ai/the-batch/issue-382",
+        "title": "Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
+        "site": "The Batch · DeepLearning.AI",
+        "description": "第 382 期：主軸是 Agent Harness 工程與一小時短課，另含 GPT-6.2 Astra、Java 安全漏洞，以及會回報量測與失敗影格的影片評測 VeriPhy。"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "今天就留一句話：模型開始找裂縫，我們要練的，是怎麼把它接成不會亂來的系統。",
+      "show": "今天就留一句話：當模型開始幫人找裂縫，我們要練的，是怎麼把它接成一個不會亂來的系統。"
+    },
+    {
+      "say": "星期日，慢慢來。我是艾琳，明天早上見。",
+      "show": "星期日，別急著開工，先替自己留一點空白。我是艾琳，明天早上見。"
+    }
+  ]
+}

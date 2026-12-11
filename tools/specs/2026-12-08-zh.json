@@ -1,0 +1,112 @@
+{
+  "title": "一支影片四十五秒，agent 的外殼卻被拆了",
+  "opening": [
+    {
+      "say": "守富，早安，我是艾琳。今天是十二月八號，星期二。",
+      "show": "守富，早安，我是艾琳。今天是 12 月 8 號，星期二。"
+    },
+    {
+      "say": "今天三件事：一支影片可以一次生四十五秒、agent 的外殼開始被拆掉，還有排行榜的榜首換人了。",
+      "show": "今天三件事：一支影片可以一次生 45 秒、agent 的外殼開始被拆掉，還有排行榜的榜首換人了。"
+    }
+  ],
+  "news": [
+    {
+      "label": "一次生 45 秒",
+      "points": [
+        "阿里新影片模型 HappyWan（社群叫 Wan 4.0）：單次生成最多 45 秒，聲音、對白、音樂原生帶著",
+        "一個請求最多吃 70 個參考素材：50 張圖、10 段影片、10 段音訊",
+        "fal 上架價 480p 每秒 0.05、720p 0.10、1080p 0.20 美元，12/14 前五折"
+      ],
+      "lines": [
+        {
+          "say": "第一件，阿里發布新的影片模型 HappyWan，社群習慣叫它 Wan 四。",
+          "show": "第一件，阿里發布新的影片模型 HappyWan，社群習慣叫它 Wan 4.0。"
+        },
+        {
+          "say": "它一次就生出四十五秒的影片，聲音、對白、音樂全在裡面，不用東拼西湊。",
+          "show": "它一次就能生出 45 秒的影片，聲音、對白、音樂都一起在裡面，不用再東拼西湊。"
+        },
+        {
+          "say": "同一個請求最多吃進七十個參考素材：五十張圖、十段影片、十段音訊，角色、場景、聲音一次鎖住。",
+          "show": "同一個請求最多可以吃進 70 個參考素材：50 張圖、10 段影片、10 段音訊——角色、場景、聲音一次鎖住。"
+        }
+      ],
+      "url": "https://fal.ai/happy-wan",
+      "link": {
+        "url": "https://fal.ai/happy-wan",
+        "title": "HappyWan AI Video Generator by Alibaba | live on fal API, MCP, Agent",
+        "site": "fal",
+        "description": "阿里最新影片模型，接在 Wan 3.0 之後：單次生成最多 45 秒的一致影片，最多 70 個參考素材、可精準編輯，成品自帶對白、音樂與音效。"
+      }
+    },
+    {
+      "label": "外殼越少越好",
+      "points": [
+        "微軟研究院論文 Freehand：把苦澀教訓帶到 agent harness",
+        "提示詞模板、工具清單、逾時、記憶壓縮門檻，都是模型看到任務前就替它做好的決定——對弱模型是拐杖，對前沿模型是牢籠",
+        "只給 shell、自己的記憶、一個計量器；五領域十一設定全勝 Codex／Claude Code／Gemini CLI，平均高 5.1 分、成本低 49%"
+      ],
+      "lines": [
+        {
+          "say": "第二件，微軟研究院的論文 Freehand，把苦澀教訓帶到 agent 的外殼上。",
+          "show": "第二件，微軟研究院的論文 Freehand，把「苦澀教訓」帶到 agent 的外殼（harness）上。"
+        },
+        {
+          "say": "他們說，提示詞模板、工具清單、逾時，都是模型還沒看到任務之前就先替它做好的決定；對弱模型是拐杖，對前沿模型是牢籠。",
+          "show": "他們說，提示詞模板、工具清單、逾時，這些都是模型還沒看到任務之前就先幫它做好的決定；對弱模型是拐杖，對前沿模型卻變成牢籠。"
+        },
+        {
+          "say": "所以只給三樣：一個 shell、一份自己的記憶、一個計量器。結果在五個領域、十一種設定全勝 Codex、Claude Code 和 Gemini CLI，平均高五點一分，成本低四成九。",
+          "show": "所以只給三樣：一個 shell、一份自己的記憶、一個計量器。結果在 5 個領域、11 種設定全勝 Codex、Claude Code 與 Gemini CLI，平均高 5.1 分，成本低 49%。"
+        }
+      ],
+      "url": "https://arxiv.org/abs/2612.02442",
+      "link": {
+        "url": "https://arxiv.org/abs/2612.02442",
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "site": "arXiv",
+        "description": "主張 harness 該替模型做的決定越少越好：只給 shell、記憶與計量器。5 個領域、3 個前沿模型家族、11 個設定全勝第一方 harness，平均高 5.1 分、成本低 49%；換成較弱模型，第一方 harness 又贏回來。"
+      }
+    },
+    {
+      "label": "榜首換人",
+      "points": [
+        "Artificial Analysis 智慧指數：Claude Fable 5.2（max）65 分居首，其後是 GPT-6.2 Astra",
+        "LMArena 的 Agent Arena Index 同樣由 Claude Fable 5.2 以 1,435 分第一，領先第二名 87 分",
+        "最強開源權重是 Kimi K3.1 Pro（47）"
+      ],
+      "lines": [
+        {
+          "say": "第三件，排行榜換人了。Artificial Analysis 的智慧指數，榜首是 Claude Fable 五點二，六十五分。",
+          "show": "第三件，排行榜換人了。Artificial Analysis 的智慧指數，榜首是 Claude Fable 5.2（max），65 分。"
+        },
+        {
+          "say": "在 LMArena 的 agent 排行榜上，它也是第一，領先第二名八十七分。",
+          "show": "在 LMArena 的 Agent Arena Index 上，它也是第一，而且領先第二名 87 分。"
+        },
+        {
+          "say": "最強的開源權重則是 Kimi K 三點一 Pro，四十七分，離榜首還有十八分。",
+          "show": "最強的開源權重則是 Kimi K3.1 Pro，47 分，離榜首還有 18 分。"
+        }
+      ],
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "link": {
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "title": "LLM Leaderboard - Comparison of AI models from OpenAI, Anthropic, Google, Meta & others",
+        "site": "Artificial Analysis",
+        "description": "超過 250 個模型的智慧、價格、速度與延遲比較。Claude Fable 5.2（max、xhigh）智慧最高，其後為 GPT-6.2 Astra（max）與 Claude Fable 5.2（high）。"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "今天留一句話：工具越少，模型越強；影片越長，說故事的門檻越低。",
+      "show": "今天留一句話：工具越少，模型越強；影片越長，說故事的門檻越低。"
+    },
+    {
+      "say": "星期二，慢慢來也可以。我是艾琳，明天早上見。",
+      "show": "星期二，慢慢來也可以。我是艾琳，明天早上見。"
+    }
+  ]
+}

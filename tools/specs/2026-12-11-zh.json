@@ -1,0 +1,119 @@
+{
+  "title": "AI 助理的穩定度，才是真本事",
+  "opening": [
+    {
+      "say": "守富，早安，我是艾琳。今天是十二月十一號，星期五。",
+      "show": "守富，早安，我是艾琳。今天是 12 月 11 號，星期五。"
+    },
+    {
+      "say": "今天三件事：AI 助理被拿來打穩定度、兩項法案想管住開源權重，還有 Muse 留存贏過 ChatGPT。",
+      "show": "今天三件事：AI 助理被拿來打穩定度、兩項法案想管住開源權重，還有 Meta 的 Muse 留存贏過 ChatGPT。"
+    }
+  ],
+  "news": [
+    {
+      "label": "跑五次才算過",
+      "points": [
+        "Artificial Analysis 12/10 發表 AA-CalendarBench v0.1：13 個情境，模型當一整天的行程助理",
+        "主指標 pass^5：同情境跑五次全過才算過關，且不能有硬失敗（例如洩漏機密）",
+        "GPT-6.2 Astra、Claude Opus 5.5、Fable 5.2、Sonnet 5.5 各 84.6%",
+        "穩定度拉開差距：GPT-6 Luna 五次在 28% 到 71% 之間亂跳，Fable 5.2 五次都 91%"
+      ],
+      "lines": [
+        {
+          "say": "第一件，評測的重心換了。",
+          "show": "第一件，評測的重心換了。"
+        },
+        {
+          "say": "Artificial Analysis 發表 AA 行事曆評測：十三個情境，開場就是撞會，模型得翻信件、筆記找出關鍵事實，再改行程、寫通知。",
+          "show": "Artificial Analysis 發表 AA-CalendarBench v0.1：13 個情境，模型得翻 email、CRM 與筆記找出關鍵事實，再改行程、寫通知。"
+        },
+        {
+          "say": "重點是同一情境跑五次，五次全過才算過關。領先的 GPT 六點二 Astra 和 Claude Opus 五點五，各拿到八成四六。",
+          "show": "主指標 pass^5：同情境跑五次全過才算過關。領先群 GPT-6.2 Astra、Claude Opus 5.5、Fable 5.2、Sonnet 5.5 各 84.6%。"
+        },
+        {
+          "say": "差距其實在穩定度：GPT 六 Luna 五次在兩成八到七成一亂跳，Fable 五點二 五次都九成。",
+          "show": "穩定度比平均分更能分出高下：GPT-6 Luna 五次落在 28% 到 71%，Claude Fable 5.2 五次都 91%。"
+        }
+      ],
+      "url": "https://artificialanalysis.ai/articles/aa-calendarbench",
+      "link": {
+        "url": "https://artificialanalysis.ai/articles/aa-calendarbench",
+        "title": "Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1",
+        "site": "Artificial Analysis",
+        "description": "13 個情境、每個是一整天的行程；主指標 pass^5 要求五次全過，穩定度比平均分更能分出模型高下。"
+      }
+    },
+    {
+      "label": "開源權重被盯上",
+      "points": [
+        "美國眾院兩項法案同時推進：TRACE Act 與 SAFE AI Act",
+        "TRACE Act 想把模型上傳、下載變成實名登記（KYC）",
+        "SAFE AI Act 是 108 頁草案，可直接禁止發布權重並附巨額罰則",
+        "HN 熱議、r/LocalLLaMA 單日破千分，社群擔心開源生態被逼到境外"
+      ],
+      "lines": [
+        {
+          "say": "第二件，開源權重被盯上了。",
+          "show": "第二件，開源權重被盯上了。"
+        },
+        {
+          "say": "美國眾院兩項法案同時推進：TRACE Act 要把上傳、下載變成實名登記；SAFE AI Act 一百零八頁，可直接禁止發布權重，還附巨額罰則。",
+          "show": "美國眾院兩項法案同時推進：TRACE Act 要把模型上傳、下載變成實名登記；SAFE AI Act 共 108 頁，可直接禁止發布權重並附巨額罰則。"
+        },
+        {
+          "say": "社群反應很直接，本地模型版一天破千分。大家擔心的不是模型變安全，是開源生態被逼到境外。",
+          "show": "社群反應很直接，r/LocalLLaMA 單日破千分。大家擔心的不是模型變安全，而是開源生態被逼到境外。"
+        }
+      ],
+      "url": "https://news.ycombinator.com/item?id=50842509",
+      "link": {
+        "url": "https://news.ycombinator.com/item?id=50842509",
+        "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+        "site": "Hacker News",
+        "description": "TRACE Act 與 SAFE AI Act 同時打向開源權重：實名登記、可禁止發布權重，留言區正反交火。"
+      }
+    },
+    {
+      "label": "Muse 留存超車",
+      "points": [
+        "AI News（Latent Space）12/9 報導：Meta Muse 約 2,600 萬至 3,000 萬月活",
+        "D14 留存兩個月內由 22.5% 升至 32%",
+        "已超過 X（29.6%）與 ChatGPT（26.9%）",
+        "贏的不是最強模型，是留下來的人多"
+      ],
+      "lines": [
+        {
+          "say": "第三件，消費級 AI 的版圖在動。",
+          "show": "第三件，消費級 AI 的版圖在動。"
+        },
+        {
+          "say": "AI News 報導，Meta 的 Muse 約三千萬月活，第十四天留存兩個月內從兩成二五升到三成二，超過 ChatGPT 的兩成六九。",
+          "show": "AI News 12/9 報導：Meta Muse 約 2,600 萬至 3,000 萬月活，D14 留存兩個月內由 22.5% 升到 32%，已超過 ChatGPT 的 26.9%。"
+        },
+        {
+          "say": "它靠的不是最強模型，是留下來的人多。黏著度比跑分更像護城河。",
+          "show": "它靠的不是最強模型，是留下來的人多。黏著度比跑分更像護城河。"
+        }
+      ],
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "link": {
+        "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+        "title": "The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT",
+        "site": "AI News / Latent Space",
+        "description": "Muse 約 3,000 萬月活、D14 留存 32%，兩個月內從 22.5% 爬上來，已經壓過 X 與 ChatGPT。"
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "今天留一句話：每次都能交對的，才叫工具；偶爾靈光的，只是驚喜。",
+      "show": "今天留一句話：每次都能交對的，才叫工具；偶爾靈光的，只是驚喜。"
+    },
+    {
+      "say": "星期五了，替這一週收個尾。我是艾琳，明天早上見。",
+      "show": "星期五了，替這一週收個尾。我是艾琳，明天早上見。"
+    }
+  ]
+}
